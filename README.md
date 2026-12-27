@@ -1,13 +1,13 @@
 
-# Jack Ivanisevic
+<div align="center">
+  <img src="./assets/logos/github-header.png" alt="Jack Ivanisevic - Principal Solutions Architect" width="100%">
+</div>
 
-### Principal Solutions Architect | AI & Machine Learning | Full-Stack Software Engineering | IT Leadership
-
-London, Ontario, Canada
-
-[LinkedIn](https://www.linkedin.com/in/jack-ivanisevic/) | [Apex Solutions & Knowledge](https://apexsandk.com/)
-
----
+<p align="center">
+  London, Ontario, Canada |
+  <a href="https://www.linkedin.com/in/jack-ivanisevic/">LinkedIn</a> |
+  <a href="https://apexsandk.com/">Apex Solutions &amp; Knowledge</a>
+</p>
 
 ## About Me
 
@@ -19,9 +19,7 @@ As Principal Solutions Architect at Apex Solutions & Knowledge (ASK), my focus i
 
 I believe technology should serve the needs of people and businesses, not the other way around.
 
-My approach extends beyond writing code. I work across the entire solution lifecycle, from understanding business requirements and architectural design through development, integration, deployment, troubleshooting, and continuous improvement.
-
----
+My approach extends beyond writing code. I work across the entire solution lifecycle, from identifying opportunities and understanding business requirements through product conceptualization, branding, architectural design, development, integration, deployment, and continuous improvement.
 
 ## What I Bring to an Organization
 
@@ -30,6 +28,7 @@ My approach extends beyond writing code. I work across the entire solution lifec
 - Hands-on full-stack web and mobile application development.
 - Artificial intelligence, machine learning, and LLM integration.
 - Enterprise systems architecture and application integration.
+- Product conceptualization, development, and branding.
 - Linux infrastructure, hosting, migrations, and production support.
 - Secure multi-tenant application architecture and access control.
 - Data management, reporting, analytics, and intelligent automation.
@@ -38,8 +37,6 @@ My approach extends beyond writing code. I work across the entire solution lifec
 - The ability to communicate complex technical concepts to technical and non-technical stakeholders.
 
 I combine established technology experience with a commitment to continuous learning and the responsible adoption of emerging technologies.
-
----
 
 ## Selected Career Accomplishments
 
@@ -50,11 +47,21 @@ I combine established technology experience with a commitment to continuous lear
 - Developed and maintained production software solutions supporting business-critical operations.
 - Completed postgraduate studies in Artificial Intelligence and Machine Learning with a 4.0 GPA and recognition on the President's Honour List.
 
----
+## Product Portfolio
 
-# Featured Platforms & Projects
+My product portfolio reflects my interest in identifying real-world problems and exploring practical technology solutions.
 
-## Invyntra — Intelligent Asset & Compliance Management
+These initiatives span multiple stages of the product lifecycle, from early conceptual design and research through prototyping, active development, beta testing, and production deployment.
+
+Each initiative represents an opportunity to apply technology, architecture, innovation, branding, and business thinking toward a meaningful objective.
+
+## Featured Platforms & Projects
+
+<br>
+
+<img align="left" src="./assets/logos/invyntra.png" alt="Invyntra Logo" width="220" hspace="20">
+
+### Invyntra — Intelligent Asset & Compliance Management
 
 **Status: Early Access / Beta**
 
@@ -62,7 +69,9 @@ Invyntra is a multi-tenant asset lifecycle and compliance management platform de
 
 The platform focuses on helping organizations improve operational visibility, reduce administrative overhead, and stay ahead of asset-related compliance obligations.
 
-### Key Capabilities
+<br clear="all">
+
+#### Key Capabilities
 
 - Multi-tenant architecture and organizational data isolation.
 - Role-based access control and permission management.
@@ -78,23 +87,27 @@ The platform focuses on helping organizations improve operational visibility, re
 
 [Project Repository](https://github.com/jack-ivanisevic/Invyntra) | [Invyntra Early Access](https://apexsandk.com/invyntra-beta/)
 
----
+<br><br>
 
-## SentriLynx — Intelligent IT Monitoring & Cybersecurity Advisory
+<img align="left" src="./assets/logos/SentriLynx-Transparent.webp" alt="SentriLynx Logo" width="220" hspace="20">
+
+### SentriLynx — Intelligent IT Monitoring & Cybersecurity Advisory
 
 **Status: In Development**
 
-**Trusted intelligence. Informed decisions.**
+*Trusted intelligence. Informed decisions.*
 
 SentriLynx is being developed to make intelligent IT monitoring and cybersecurity guidance accessible, affordable, and understandable for small businesses.
+
+Its objective is to help businesses understand their technology environments, recognize potential threats, and make informed security decisions without requiring them to become cybersecurity experts.
+
+<br clear="all">
 
 Small businesses increasingly face many of the same technology and cybersecurity challenges as larger organizations, frequently without dedicated IT departments, specialist expertise, or enterprise-level budgets.
 
 SentriLynx aims to help close that gap by combining conventional monitoring technologies, artificial intelligence, and practical guidance.
 
-Its objective is to help businesses understand their technology environments, recognize potential threats, and make informed security decisions without requiring them to become cybersecurity experts.
-
-### Planned Capabilities
+#### Planned Capabilities
 
 - Proactive technology and security monitoring.
 - AI-assisted threat and vulnerability analysis.
@@ -107,7 +120,7 @@ Its objective is to help businesses understand their technology environments, re
 - Identification of situations requiring specialist assistance.
 - Human oversight and transparent decision-making.
 
-### Design Philosophy
+#### Design Philosophy
 
 - Observe Vigilantly.
 - Think Intelligently.
@@ -119,21 +132,28 @@ The platform is not currently available as an operational monitoring or cybersec
 
 [Learn About SentriLynx](https://apexsandk.com/sentrilynx/)
 
----
+<br><br>
 
-## Synqorpacity — Intelligent AI Agent Orchestration
+<img align="left" src="./assets/logos/Synqorpacity.png" alt="Synqorpacity Logo" width="220" hspace="20">
+
+### Synqorpacity — Intelligent AI Agent Orchestration
 
 **Status: Early-Stage Design**
 
 Synqorpacity is an AI orchestration initiative exploring how specialized AI agents can collaborate to support complex business, operational, and software development workflows.
 
+The underlying philosophy is that a coordinated collection of specialized capabilities can accomplish more than isolated systems working independently.
+
+<br clear="all">
+
 Rather than relying on a single general-purpose AI agent, Synqorpacity explores coordinated environments in which specialized agents contribute their individual capabilities toward defined objectives.
 
-### Design Objectives
+#### Design Objectives
 
 - Multi-agent coordination and task delegation.
 - Intelligent workflow orchestration.
 - Specialized AI agent roles and responsibilities.
+- Collaborative problem-solving.
 - Human-in-the-loop decision-making.
 - Approval-based execution.
 - Context and knowledge management.
@@ -146,9 +166,11 @@ The objective is not simply to automate individual tasks, but to coordinate spec
 
 Synqorpacity is currently an early-stage architecture and product design initiative.
 
----
+<br><br>
 
-## Apex Solutions & Knowledge — Corporate Website
+<img align="left" src="./assets/logos/ask-logo.png" alt="Apex Solutions &amp; Knowledge Logo" width="220" hspace="20">
+
+### Apex Solutions & Knowledge — Corporate Website
 
 **Status: Live**
 
@@ -156,7 +178,9 @@ A custom WordPress platform developed for Apex Solutions & Knowledge (ASK), inco
 
 The website provides a foundation for communicating ASK's technology services, showcasing proprietary software initiatives, and supporting business development.
 
-### Key Features
+<br clear="all">
+
+#### Key Features
 
 - Custom WordPress block theme.
 - Reusable templates and page patterns.
@@ -174,15 +198,21 @@ The website provides a foundation for communicating ASK's technology services, s
 
 [Visit Apex Solutions & Knowledge](https://apexsandk.com/)
 
----
+<br><br>
 
-## PolicyIQ — AI-Assisted Policy Governance
+<img align="left" src="./assets/logos/policyiq.png" alt="PolicyIQ Logo" width="220" hspace="20">
+
+### PolicyIQ — AI-Assisted Policy Governance
+
+**Status: Portfolio Project**
 
 A portfolio project focused on organizational policy management, document governance, version control, approvals, and compliance processes.
 
 PolicyIQ explores how intelligent technology can help organizations improve access to policies, maintain accountability, and simplify policy-related operational workflows.
 
-### Project Focus
+<br clear="all">
+
+#### Project Focus
 
 - Policy lifecycle management.
 - Version control and audit history.
@@ -197,11 +227,15 @@ PolicyIQ explores how intelligent technology can help organizations improve acce
 
 [Project Repository](https://github.com/jack-ivanisevic/PolicyIQ)
 
----
+<br><br>
 
-# Additional Research & Product Initiatives
+## Additional Research & Product Initiatives
 
-## ASK Learning Suite — AI-Powered Learning Intelligence
+<br>
+
+<img align="left" src="./assets/logos/Learning%20Suite%20Glossy%20Emblem.png" alt="ASK Learning Suite Logo" width="220" hspace="20">
+
+### ASK Learning Suite — AI-Powered Learning Intelligence
 
 **Status: Product Planning**
 
@@ -209,21 +243,35 @@ The ASK Learning Suite is an envisioned modular AI-powered learning ecosystem de
 
 The platform is intended to complement existing Learning Management Systems or operate independently through specialized, interconnected modules.
 
-### Planned Modules
+<br clear="all">
 
-| Module | Purpose |
-| --- | --- |
-| LearnPilot | Personalized AI-assisted learning and microlearning |
-| QuizLab | Intelligent assessments and adaptive quizzes |
-| TrackAI | Learning progress, mastery tracking, and analytics |
-| Guardian | Learning integrity, verification, and compliance |
-| VoxPhyre | Lecture intelligence, transcription, and AI-assisted understanding |
+#### Planned Modules
+
+- **LearnPilot** — Personalized AI-assisted learning and microlearning.
+- **QuizLab** — Intelligent assessments and adaptive quizzes.
+- **TrackAI** — Learning progress, mastery tracking, and analytics.
+- **Guardian** — Learning integrity, verification, and compliance.
+- **VoxPhyre** — Lecture intelligence, transcription, and AI-assisted understanding.
+
+The initiative draws upon my background in software development, adult education, artificial intelligence, and educational technology.
+
+<br><br>
+
+<img align="left" src="./assets/logos/learn_pilot.png" alt="LearnPilot Logo" width="220" hspace="20">
 
 ### LearnPilot — AI-Powered Personal Learning
 
+**Status: Product Planning**
+
+*Learn a little. Remember a lot.*
+
 LearnPilot is envisioned as a learner-focused application that promotes long-term knowledge retention through personalized, AI-assisted microlearning experiences.
 
-Planned capabilities include:
+It is intended to operate independently or as a component of the broader ASK Learning Suite.
+
+<br clear="all">
+
+#### Planned Capabilities
 
 - Personalized learning pathways.
 - Five-to-ten-minute microlearning sessions.
@@ -235,15 +283,21 @@ Planned capabilities include:
 
 **Planned Technology:** React Native, TypeScript, Node.js, Express, PostgreSQL, Prisma, AI services
 
----
+<br><br>
 
-## VaultIQ — Intelligent Document Management
+<img align="left" src="./assets/logos/VaultIQ.png" alt="VaultIQ Logo" width="220" hspace="20">
 
-**Status: Product Planning / Development on Hold**
+### VaultIQ — Intelligent Document Management
+
+**Status: Product Planning / Development On Hold**
+
+*Secure. Intelligent. Accessible.*
 
 VaultIQ is a proposed AI-assisted document intelligence platform focused on simplifying how organizations securely store, organize, discover, and manage important documents throughout their lifecycle.
 
-### Planned Capabilities
+<br clear="all">
+
+#### Planned Capabilities
 
 - Secure document storage and organization.
 - AI-assisted document classification and tagging.
@@ -256,15 +310,21 @@ VaultIQ is a proposed AI-assisted document intelligence platform focused on simp
 
 **Planned Technology:** React, TypeScript, Node.js, REST APIs, OCR, AI/NLP
 
----
+<br><br>
 
-## PieceFall — Interactive Puzzle Game
+<img align="left" src="./assets/logos/piecefall.png" alt="PieceFall Game Logo" width="220" hspace="20">
+
+### PieceFall — Interactive Puzzle Game
 
 **Status: Prototype**
 
 PieceFall is an original mobile puzzle game exploring image-based challenges, gravity-driven movement, connected tile groups, and interactive game mechanics.
 
-### Project Highlights
+The project provides an opportunity to explore interactive software engineering, mobile performance, game logic, animation, and user experience design.
+
+<br clear="all">
+
+#### Project Highlights
 
 - Custom tile movement and collision logic.
 - Dynamic joining and separation of connected tile groups.
@@ -277,28 +337,53 @@ PieceFall is an original mobile puzzle game exploring image-based challenges, gr
 
 **Technology:** React Native, TypeScript, JavaScript
 
----
+<br><br>
 
-# Technical Expertise
+## Technical Expertise
 
-## Core Technology Stack
+### Core Technology Stack
 
-| Area | Technologies & Capabilities |
-| --- | --- |
-| Programming Languages | Python, PHP, JavaScript, TypeScript, SQL, Java, Bash, HTML, CSS |
-| Frontend Development | React, React Native, Expo, Vite, Vue.js, WordPress |
-| Backend Development | Node.js, Express, FastAPI, PHP, Laravel, REST APIs |
-| Databases | PostgreSQL, MySQL, MariaDB, Prisma, relational data modeling |
-| Artificial Intelligence | Machine learning, LLM integration, prompt engineering, RAG, NLP fundamentals, model evaluation |
-| Development Tools | Git, GitHub, VS Code, Postman, DBeaver, Docker |
-| Infrastructure | Linux, Ubuntu, AlmaLinux, Plesk, SSH, DNS, hosting and server administration |
-| Security | Authentication, RBAC, tenant isolation, secure APIs, vulnerability awareness, backup and recovery |
-| Automation | API integration, workflow orchestration, data processing, intelligent business automation |
-| Marketing Technology | Klaviyo, Mailchimp, GA4, CRM integration, lifecycle automation, email deliverability |
+**Programming Languages**
 
----
+Python, PHP, JavaScript, TypeScript, SQL, Java, Bash, HTML, CSS.
 
-## Software Engineering & Architecture
+**Frontend Development**
+
+React, React Native, Expo, Vite, Vue.js, WordPress.
+
+**Backend Development**
+
+Node.js, Express, FastAPI, PHP, Laravel, REST APIs.
+
+**Databases**
+
+PostgreSQL, MySQL, MariaDB, Prisma, relational data modeling.
+
+**Artificial Intelligence**
+
+Machine learning, LLM integration, prompt engineering, RAG, NLP fundamentals, model evaluation.
+
+**Development Tools**
+
+Git, GitHub, VS Code, Postman, DBeaver, Docker.
+
+**Infrastructure**
+
+Linux, Ubuntu, AlmaLinux, Plesk, SSH, DNS, hosting and server administration.
+
+**Security**
+
+Authentication, RBAC, tenant isolation, secure APIs, vulnerability awareness, backup and recovery.
+
+**Automation**
+
+API integration, workflow orchestration, data processing, intelligent business automation.
+
+**Marketing Technology**
+
+Klaviyo, Mailchimp, GA4, CRM integration, lifecycle automation, email deliverability.
+
+### Software Engineering & Architecture
 
 - Full-stack web application development.
 - Cross-platform mobile application development.
@@ -315,9 +400,7 @@ PieceFall is an original mobile puzzle game exploring image-based challenges, gr
 - Software testing and continuous improvement.
 - Version control and deployment workflows.
 
----
-
-## Artificial Intelligence & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 - Large Language Models (LLMs).
 - Machine learning fundamentals.
@@ -335,9 +418,7 @@ PieceFall is an original mobile puzzle game exploring image-based challenges, gr
 - Human-in-the-loop AI workflows.
 - Responsible AI adoption and governance principles.
 
----
-
-## Data Engineering & Business Intelligence
+### Data Engineering & Business Intelligence
 
 - Relational database design.
 - SQL querying and data manipulation.
@@ -351,9 +432,7 @@ PieceFall is an original mobile puzzle game exploring image-based challenges, gr
 - Business process automation.
 - Data-driven decision support.
 
----
-
-## Infrastructure & IT Operations
+### Infrastructure & IT Operations
 
 - Linux server administration.
 - Ubuntu and AlmaLinux environments.
@@ -370,9 +449,7 @@ PieceFall is an original mobile puzzle game exploring image-based challenges, gr
 - Systems monitoring and maintenance.
 - Technology lifecycle management.
 
----
-
-## Security & Responsible Technology
+### Security & Responsible Technology
 
 - Secure application architecture.
 - User authentication and authorization.
@@ -388,13 +465,9 @@ PieceFall is an original mobile puzzle game exploring image-based challenges, gr
 - Responsible AI integration.
 - Human oversight and accountable automation.
 
----
-
-## CRM, Marketing & Customer Automation
+### CRM, Marketing & Customer Automation
 
 My technical background is complemented by experience in digital marketing systems, customer lifecycle management, and business automation.
-
-### Areas of Experience
 
 - CRM and marketing platform integration.
 - Email lifecycle automation.
@@ -412,9 +485,31 @@ My technical background is complemented by experience in digital marketing syste
 
 **Platforms:** Klaviyo, Mailchimp, Google Analytics, WordPress
 
----
+## Product Development & Innovation
 
-# My Approach to Artificial Intelligence
+I believe successful product development involves considerably more than writing software.
+
+A well-designed product requires an understanding of its intended audience, business objectives, technical requirements, operational limitations, competitive environment, and long-term sustainability.
+
+My approach to product development includes:
+
+- Identifying business problems and opportunities.
+- Customer discovery and requirements analysis.
+- Product conceptualization and definition.
+- Brand identity and product positioning.
+- User experience and interface design.
+- Technical architecture and technology selection.
+- Data modeling and integration planning.
+- Software development and prototyping.
+- Security, privacy, and operational accountability.
+- Testing and deployment.
+- Customer feedback and continuous improvement.
+
+The projects presented in this portfolio reflect different stages of that process.
+
+Not every idea becomes a production application, and not every prototype becomes a commercial product. However, each initiative contributes to my understanding of technology, innovation, and practical problem-solving.
+
+## My Approach to Artificial Intelligence
 
 I view artificial intelligence as an engineering capability that should complement human judgment, professional experience, and established software development practices.
 
@@ -437,24 +532,24 @@ I believe AI-generated outputs should be evaluated, tested, and validated rather
 
 The goal is not simply to use artificial intelligence, but to use it intelligently and responsibly.
 
----
-
-# Engineering Philosophy
+## Engineering & Leadership Philosophy
 
 - Understand the problem before selecting the technology.
 - Design security and data integrity into the architecture.
 - Build software that is maintainable and understandable.
 - Prioritize practical solutions over unnecessary complexity.
 - Test assumptions before implementing solutions.
-- Automate repetitive tasks where automation provides measurable value.
+- Automate repetitive tasks where automation provides meaningful value.
 - Maintain human accountability for consequential decisions.
 - Document decisions, architecture, and operational processes.
+- Encourage collaboration, knowledge sharing, and continuous improvement.
+- Recognize that leadership involves listening, mentoring, and supporting others.
 - Treat continuous learning as a professional responsibility.
 - Build technology that delivers meaningful value to the people who use it.
 
----
+I believe effective technology leadership requires the ability to understand both the technical details and the broader organizational objectives.
 
-# Professional Experience
+## Professional Experience
 
 My professional background includes experience as:
 
@@ -470,13 +565,11 @@ These experiences have provided me with a broad perspective on technology, busin
 
 I am comfortable working independently, collaborating with multidisciplinary teams, communicating with stakeholders, mentoring others, and taking ownership of complex technical challenges.
 
----
+## Education
 
-# Education
+### Fanshawe College — London, Ontario, Canada
 
-## Fanshawe College — London, Ontario, Canada
-
-### Artificial Intelligence & Machine Learning
+#### Artificial Intelligence & Machine Learning
 
 **2024–2025**
 
@@ -490,7 +583,7 @@ Ontario College Graduate Certificate
 - Predictive modeling.
 - Model evaluation and applied AI solutions.
 
-### Mobile Application Development
+#### Mobile Application Development
 
 **2022–2024**
 
@@ -501,7 +594,7 @@ Ontario College Graduate Certificate
 - Database integration.
 - Mobile application architecture.
 
-### Web Development & Internet Applications
+#### Web Development & Internet Applications
 
 **2020–2021**
 
@@ -511,7 +604,7 @@ Ontario College Graduate Certificate
 - Server-side programming.
 - Web application design and development.
 
-### Marketing Management
+#### Marketing Management
 
 **2025–2026 — Additional Postgraduate Coursework**
 
@@ -522,9 +615,7 @@ Ontario College Graduate Certificate
 - Business development.
 - Marketing analytics.
 
----
-
-# Professional Development
+## Professional Development
 
 My approach to professional development combines formal education, industry training, independent research, practical experimentation, and extensive real-world technology experience.
 
@@ -540,9 +631,7 @@ Areas of ongoing learning include:
 - Digital marketing and business automation.
 - Agile development and Scrum methodologies.
 
----
-
-# Apex Solutions & Knowledge (ASK)
+## Apex Solutions & Knowledge (ASK)
 
 **Data-Driven Answers on Demand.**
 
@@ -561,19 +650,14 @@ ASK also serves as a foundation for developing original software platforms that 
 
 My philosophy is simple:
 
-Understand the problem.
-
-Determine the appropriate solution.
-
-Build it responsibly.
-
-Deliver meaningful results.
+1. Understand the problem.
+2. Determine the appropriate solution.
+3. Build it responsibly.
+4. Deliver meaningful results.
 
 [Visit Apex Solutions & Knowledge](https://apexsandk.com/)
 
----
-
-# Professional Opportunities
+## Professional Opportunities
 
 I am interested in opportunities where I can contribute to meaningful technology initiatives, solve challenging problems, and collaborate with teams that value curiosity, accountability, and continuous improvement.
 
@@ -595,18 +679,20 @@ I am open to remote opportunities across Canada and internationally where Canadi
 
 I bring a combination of established professional experience, hands-on technical capabilities, business awareness, and a genuine commitment to continuous learning.
 
----
+## Let's Connect
 
-# Let's Connect
+<div align="center">
+  <a href="https://www.linkedin.com/in/jack-ivanisevic/">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/jack-ivanisevic/">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://apexsandk.com/">
+    <img src="https://img.shields.io/badge/ASK-Company_Website-164E63?style=for-the-badge" alt="ASK Website">
+  </a>
+</div>
 
-- [LinkedIn](https://www.linkedin.com/in/jack-ivanisevic/)
-- [GitHub](https://github.com/jack-ivanisevic/)
-- [Apex Solutions & Knowledge](https://apexsandk.com/)
-
-London, Ontario, Canada
-
----
-
-### Ask Clearly. Act Patiently. Trust the Timing.
-
-*Technology should solve problems, not create more of them.*
+<p align="center">
+  London, Ontario, Canada
+</p>
