@@ -4,55 +4,64 @@
 </p>
 
 <p align="center">
-  <strong>Principal Solutions Architect | Full-Stack Developer | AI & Machine Learning | Technology Leader</strong>
+  <strong>Software Engineering | Solutions Architecture | Artificial Intelligence | Technology Leadership | Marketing Technology</strong>
 </p>
 
 <p align="center">
   London, Ontario, Canada
   <br>
-  <a href="https://www.linkedin.com/in/jack-ivanisevic/">LinkedIn</a>
-  &nbsp;|&nbsp;
-  <a href="https://apexsandk.com/">Apex Solutions & Knowledge</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/jack-ivanisevic?tab=repositories">GitHub Repositories</a>
+  <a href="https://www.linkedin.com/in/jack-ivanisevic/">Connect with me on LinkedIn</a>
 </p>
 
 ## About Me
 
-I am a technology professional, hands-on software developer and solutions architect with over 20 years of experience spanning software development, IT systems, business automation, technology leadership and digital transformation.
+I am an experienced technology professional, hands-on software developer and solutions architect with over 20 years of experience across software development, IT systems, technology leadership, business automation and digital transformation.
 
-As Principal Solutions Architect at **Apex Solutions & Knowledge (ASK)**, I focus on translating real-world business challenges into practical software solutions through intelligent automation, thoughtful architecture and responsible application of emerging technologies.
+My strength lies in bridging the gap between business challenges and technical solutions. I bring together practical development experience, architectural thinking, leadership and an understanding of how technology contributes to organizational success.
 
-My experience extends beyond writing code. I understand the importance of business requirements, product strategy, user experience, security, infrastructure, branding, implementation and long-term maintainability.
+My background also encompasses digital marketing, lifecycle marketing, customer engagement, CRM systems and marketing automation. This interdisciplinary experience allows me to approach technology from both technical and commercial perspectives, understanding how software, data and automation can support customer acquisition, engagement, retention and business growth.
 
-I bring together established technology experience and recent formal education in artificial intelligence, machine learning, mobile application development and web development.
+As technology continues to evolve, so do I. My formal education in artificial intelligence, machine learning, mobile application development and web development, along with additional coursework in marketing management, complements my extensive professional experience.
 
-## Professional Highlights
+I am equally comfortable developing applications, designing systems, solving complex technical problems, mentoring colleagues and contributing to strategic technology and business decisions.
+
+## Career Highlights
 
 - Served as Director of IT Systems, overseeing technology operations, software solutions and business process improvements.
 - Helped transform instructor-led training into an online learning platform supporting approximately 40,000–50,000 users across multiple organizations.
 - Helped reduce typical client onboarding time from approximately four days to one through automation and process improvements.
-- Designed and developed database-driven applications, reporting systems, integrations and administrative tools.
-- Managed Linux-based hosting environments, application deployments, database migrations and server infrastructure.
+- Designed database-driven applications, integrations, reporting systems and administrative tools.
+- Developed and executed digital marketing campaigns supporting customer engagement, online visibility and business growth.
+- Integrated marketing technologies, customer communications, reporting systems and automated business workflows.
+- Developed marketing analytics and reporting solutions that translated performance data into actionable business insights.
+- Managed Linux infrastructure, application deployments, database migrations and hosting environments.
 - Achieved a 4.0 GPA and President's Honour List recognition in Artificial Intelligence and Machine Learning.
-- Combined technical development with business strategy, digital marketing and customer relationship management.
+- Continued expanding my technical capabilities through independent development, research and professional education.
 
-## Core Areas of Expertise
+## Professional Capabilities
 
-- Full-stack software engineering
-- Artificial intelligence and machine learning
-- Intelligent automation and systems integration
-- Software architecture and product development
-- Database design and data management
-- IT infrastructure and systems administration
-- Technical leadership and project delivery
-- Business process optimization
+- Full-Stack Software Development
+- Software Architecture and Systems Design
+- Artificial Intelligence and Machine Learning
+- Intelligent Automation and AI Integration
+- Database Architecture and Data Management
+- IT Infrastructure and Systems Administration
+- Technical Leadership and Mentorship
+- Business Process Improvement
+- Product Planning and Development
+- Technology Strategy and Implementation
+- Digital and Lifecycle Marketing
+- CRM and Marketing Automation
+- Customer Journey Optimization
+- Marketing Analytics and Business Intelligence
 
-## Featured Projects
+## Featured Development Projects
 
-The following initiatives represent my current development priorities and interests. They span different stages of the product lifecycle, from architecture and discovery through implementation and testing.
+These projects demonstrate my approach to solving practical problems, designing software architectures, exploring emerging technologies and translating ideas into technical solutions.
 
-<img align="left" src="./assets/logos/invyntra.png" alt="Invyntra" width="220" hspace="20">
+<br>
+
+<img align="left" src="./assets/logos/invyntra.png" alt="Invyntra" width="170" hspace="20">
 
 ### Invyntra
 
@@ -60,22 +69,23 @@ The following initiatives represent my current development priorities and intere
 
 **Status:** Active Development / Early Access
 
-A business-focused platform designed to help organizations manage assets, inspections, maintenance requirements, expiration dates and regulatory compliance.
+A software platform designed to help organizations manage assets, inspections, maintenance requirements, expiration dates and compliance obligations.
 
 <br clear="all">
 
-**Key capabilities:**
+**Demonstrated capabilities:**
 
-- Multi-tenant and white-label architecture
-- Role-based access control
-- Customizable asset data and compliance tracking
-- Inspection, maintenance and expiration management
-- Reporting, notifications and legacy data migration
+- Full-stack application development
+- Multi-tenant software architecture
+- Role-based access control and data isolation
+- Relational database design and migration
+- Business workflow automation
+- API design and application integration
 
-**Technologies:** React, TypeScript, Node.js, Express, Prisma, PostgreSQL
+**Technology:** React, TypeScript, Node.js, Express, Prisma, PostgreSQL
 
-[GitHub Repository](https://github.com/jack-ivanisevic/Invyntra) | [Product Information](https://apexsandk.com/invyntra-beta/)
-
+<br>
+<br>
 <br>
 
 <img align="left" src="./assets/logos/SentriLynx-Transparent.webp" alt="SentriLynx" width="220" hspace="20">
@@ -86,20 +96,21 @@ A business-focused platform designed to help organizations manage assets, inspec
 
 **Status:** Active Development
 
-An emerging cybersecurity platform focused on making intelligent, accessible and understandable cybersecurity available to small and medium-sized businesses.
+An emerging platform exploring how artificial intelligence can make cybersecurity monitoring, risk identification and technical guidance more accessible to small and medium-sized businesses.
 
 <br clear="all">
 
-**Development objectives:**
+**Areas of development:**
 
-- Intelligent IT monitoring and risk identification
-- AI-assisted threat analysis and prioritization
-- Plain-language explanations and actionable recommendations
-- Human oversight and permission-based interventions
-- Accessible cybersecurity reporting for business owners
+- AI-assisted threat analysis
+- Systems monitoring and risk prioritization
+- Intelligent recommendations
+- Human-in-the-loop decision-making
+- Accessible technical reporting
+- Responsible AI implementation
 
-[Product Information](https://apexsandk.com/sentrilynx/)
-
+<br>
+<br>
 <br>
 
 <img align="left" src="./assets/logos/Synqorpacity.png" alt="Synqorpacity" width="220" hspace="20">
@@ -110,35 +121,41 @@ An emerging cybersecurity platform focused on making intelligent, accessible and
 
 **Status:** Early-Stage Design and Development
 
-An emerging platform exploring how multiple AI agents, tools and human decision-makers can collaborate within structured, accountable and intelligent workflows.
+An emerging software initiative exploring how AI agents, software tools and human decision-makers can collaborate within structured and accountable workflows.
 
 <br clear="all">
 
-**Development objectives:**
+**Areas of exploration:**
 
-- Multi-agent coordination and collaboration
+- Multi-agent architecture
 - Intelligent task delegation
-- Human-in-the-loop decision-making
-- Workflow and knowledge management
-- Transparent, accountable AI-assisted operations
+- AI workflow orchestration
+- Human approval processes
+- Knowledge management
+- Collaborative automation
 
-## Additional Projects & Innovation
+<br>
+<br>
 
-These projects demonstrate my broader interests in software engineering, artificial intelligence, business applications, education and product development.
+## Additional Development & Innovation
 
-Not every initiative is a production application. Some are prototypes, architectural explorations or concepts intended for future development.
+My portfolio also includes independent development projects, prototypes and product concepts across business technology, education, artificial intelligence and mobile applications.
 
-<img align="left" src="./assets/logos/ask-logo.png" alt="Apex Solutions and Knowledge" width="220" hspace="20">
+These initiatives are at different stages of development and demonstrate the breadth of my technical interests and product development capabilities.
+
+<br>
+
+<img align="left" src="./assets/logos/ask-logo.png" alt="Apex Solutions and Knowledge" width="170" hspace="20">
 
 ### Apex Solutions & Knowledge
 
-**Technology Solutions & Digital Innovation**
+**Technology Consultancy & Software Development**
 
-**Status:** Active / Live Website
+**Status:** Active
 
-The business and technology consultancy through which I explore, design and deliver solutions involving AI, custom software, automation, data analytics, web development and technology services.
+My independent technology initiative encompassing software development, artificial intelligence, systems integration, infrastructure and business automation.
 
-[Visit ASK](https://apexsandk.com/)
+**Focus:** Solutions architecture, technology strategy, marketing technology and implementation.
 
 <br clear="all">
 <br>
@@ -151,11 +168,9 @@ The business and technology consultancy through which I explore, design and deli
 
 **Status:** Portfolio Project
 
-Exploring how artificial intelligence and modern software can improve access to organizational policies, support governance and simplify policy interpretation.
+Exploring how artificial intelligence can improve access to organizational policies, simplify information retrieval and support governance.
 
-**Technologies:** React Native, Expo, TypeScript, PostgreSQL, REST APIs
-
-[GitHub Repository](https://github.com/jack-ivanisevic/PolicyIQ)
+**Focus:** AI integration, mobile development and information architecture.
 
 <br clear="all">
 <br>
@@ -164,11 +179,11 @@ Exploring how artificial intelligence and modern software can improve access to 
 
 ### ASK Learning Suite
 
-**Intelligent Learning & Educational Technology**
+**Intelligent Educational Technology**
 
 **Status:** Product Planning
 
-A proposed ecosystem of connected educational applications focused on personalized learning, intelligent assessments, progress analytics, learning integrity and accessible educational content.
+A proposed ecosystem of educational applications exploring personalized learning, intelligent assessments, progress analytics and accessible educational content.
 
 **Planned applications:** LearnPilot, QuizLab, TrackAI, Guardian and VoxPhyre.
 
@@ -183,9 +198,9 @@ A proposed ecosystem of connected educational applications focused on personaliz
 
 **Status:** Product Planning
 
-An educational application concept designed around short, focused learning sessions, adaptive content and individualized learning experiences.
+An educational application concept focused on short learning sessions, adaptive content and individualized learning experiences.
 
-Part of the proposed ASK Learning Suite.
+**Focus:** Artificial intelligence, mobile learning and adult education.
 
 <br clear="all">
 <br>
@@ -198,7 +213,9 @@ Part of the proposed ASK Learning Suite.
 
 **Status:** Concept / Development on Hold
 
-A proposed secure document intelligence platform exploring document classification, OCR, intelligent search, information retrieval and document lifecycle management.
+A proposed document intelligence platform exploring secure document management, intelligent classification and information retrieval.
+
+**Focus:** Document security, OCR, intelligent search and lifecycle management.
 
 <br clear="all">
 <br>
@@ -211,43 +228,56 @@ A proposed secure document intelligence platform exploring document classificati
 
 **Status:** Prototype
 
-An original mobile puzzle game project exploring interactive application development, game mechanics, user engagement and mobile interface design.
+An original mobile game project exploring game mechanics, interactive application development and mobile user experiences.
 
-**Technologies:** React Native, TypeScript
+**Focus:** React Native, TypeScript, game logic and interface design.
 
 <br clear="all">
+<br>
 
-## Technical Toolkit
+## Technical & Professional Toolkit
 
-My technical experience encompasses multiple disciplines and technologies, with varying levels of professional experience and hands-on familiarity.
+My technical background encompasses professional experience, independent development, formal education and ongoing exploration across the following technologies and disciplines.
 
-**Programming Languages**
+### Programming & Software Development
 
 Python · PHP · JavaScript · TypeScript · SQL · HTML · CSS
 
-**Frameworks & Application Development**
+### Frameworks & Application Technologies
 
 React · React Native · Expo · Node.js · Express · Laravel · Vue.js · WordPress
 
-**Artificial Intelligence & Machine Learning**
+### Artificial Intelligence & Machine Learning
 
-Machine Learning · Large Language Models · Generative AI · RAG · AI Agents · Intelligent Automation · Natural Language Processing
+Machine Learning · Generative AI · Large Language Models · RAG · AI Agents · Natural Language Processing · Intelligent Automation
 
-**Data & Databases**
+### Databases & Data Management
 
-PostgreSQL · MySQL · MariaDB · Prisma · Database Design · Data Analytics · Data Migration
+PostgreSQL · MySQL · MariaDB · Prisma · Relational Database Design · Data Analytics · Data Migration
 
-**Infrastructure & Development Tools**
+### Infrastructure & Development Tools
 
-Linux · Ubuntu · AlmaLinux · Docker · Git · GitHub · Plesk · Apache · Nginx · Bash · REST APIs · Postman
+Linux · Ubuntu · AlmaLinux · Docker · Git · GitHub · Plesk · Apache · Nginx · Bash · Postman · REST APIs
 
-**Business & Digital Technologies**
+### Lifecycle Marketing & Customer Engagement
 
-CRM · Email Marketing Automation · Klaviyo · Mailchimp · Google Analytics · Business Intelligence · Workflow Automation · Email Deliverability
+Customer Journey Mapping · Customer Acquisition · Customer Engagement · Customer Retention · Audience Segmentation · Email Marketing · Customer Communications · Campaign Optimization · Personalization
+
+### CRM & Marketing Technology
+
+CRM Systems · Klaviyo · Mailchimp · Marketing Automation · Automated Email Workflows · Email Deliverability · Marketing System Integrations · AI-Assisted Marketing
+
+### Digital Marketing & Analytics
+
+Google Analytics (GA4) · Google Search Console · Technical SEO · Conversion Rate Optimization · A/B Testing · Campaign Performance Analysis · KPI Reporting · Content Strategy · Social Media Marketing
+
+### Business & Operational Technologies
+
+Business Intelligence · Business Process Automation · Reporting Systems · Systems Integration · Data-Driven Decision-Making · Digital Transformation
 
 ## Education
 
-### Fanshawe College — London, Ontario
+### Fanshawe College — London, Ontario, Canada
 
 **Artificial Intelligence and Machine Learning**  
 Ontario College Graduate Certificate | 2025  
@@ -262,41 +292,42 @@ Completed 2021
 **Marketing Management**  
 Additional postgraduate coursework
 
-## My Approach to Technology
+## What I Bring to an Organization
 
-I believe effective technology begins with understanding the problem rather than simply selecting a technology.
+- The ability to understand both business requirements and technical challenges.
+- Hands-on development experience combined with technology leadership.
+- An architectural mindset that considers security, scalability and maintainability.
+- Experience taking ownership of projects and solving complex problems.
+- An understanding of marketing, customer engagement and the customer lifecycle.
+- The ability to connect software, data and automation with business and marketing objectives.
+- An appreciation for documentation, collaboration and knowledge sharing.
+- The ability to work independently while contributing effectively within a team.
+- A commitment to continuous learning and professional development.
 
-My approach emphasizes:
-
-- Building solutions around genuine business and user needs.
-- Balancing innovation with reliability, security and maintainability.
-- Taking ownership of both technical decisions and business outcomes.
-- Applying artificial intelligence responsibly and purposefully.
-- Supporting collaboration, knowledge sharing and continuous improvement.
-
-I value the ability to contribute as both a hands-on developer and a technology leader.
+I believe the value of a technology professional is measured not only by the technologies they know, but by their ability to apply that knowledge to meaningful challenges.
 
 ## Professional Opportunities
 
-I welcome conversations concerning:
+I am interested in contributing to organizations where I can apply my experience, technical capabilities and leadership skills while continuing to learn and grow.
 
-- Senior and full-stack software development
-- AI and machine learning development
-- Solutions architecture
-- IT leadership and technology management
-- Systems integration and intelligent automation
-- Technical consulting and collaborative product development
+Areas of professional interest include:
 
-Based in London, Ontario, Canada, I am open to remote opportunities, suitable local positions and professional collaborations.
+- Senior Software Development
+- Full-Stack Software Engineering
+- Solutions Architecture
+- Artificial Intelligence and Machine Learning
+- IT Systems and Technology Leadership
+- Systems Integration and Intelligent Automation
+- Marketing Technology and Automation
+- CRM and Lifecycle Marketing
+- Email Marketing and Customer Engagement
+- Technical Consulting
+- Software Product Development
+
+Based in London, Ontario, Canada, I welcome conversations regarding remote employment, suitable local opportunities and collaborative technology initiatives.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jack-ivanisevic/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
-  </a>
-  <a href="https://apexsandk.com/">
-    <img src="https://img.shields.io/badge/ASK-Visit%20Website-17365D?style=for-the-badge" alt="Apex Solutions and Knowledge">
-  </a>
-  <a href="https://github.com/jack-ivanisevic?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge" alt="Connect with Jack Ivanisevic on LinkedIn">
   </a>
 </p>
