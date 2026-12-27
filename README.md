@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/logos/github-header.png" alt="Jack Ivanisevic - Technology Leadership, Software Engineering and Artificial Intelligence" width="100%">
+  <img src="./assets/logos/Jack-ProfileBanner.png" alt="Jack Ivanisevic - Solutions Architecture, Software Engineering, AI, Technology Leadership and Lifecycle Marketing Management" width="100%">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   London, Ontario, Canada
-  <br>
+  <br><br>
   <a href="https://www.linkedin.com/in/jack-ivanisevic/">Connect with me on LinkedIn</a>
 </p>
 
