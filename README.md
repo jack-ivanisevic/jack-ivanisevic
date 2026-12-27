@@ -1,375 +1,612 @@
-<img width="1672" height="748" alt="Jack003-ASK-Background" src="https://github.com/user-attachments/assets/5c82d51f-39ba-415f-9468-1aac91ada7dc" />
-<br>
-I design, build, and stabilize backend systems, APIs, and integrations that support real-world business operations — especially when systems are messy, unreliable, or not scaling.<br><br>
-My work focuses on stabilizing applications, connecting systems correctly, and improving how data flows between platforms, including CRM and lifecycle marketing systems where they impact revenue and performance.<br>
-<br>
-I work across PHP, WordPress, Node.js, TypeScript, Python (FastAPI), React, and SQL-based systems to deliver reliable, production-ready solutions.
+
+# Jack Ivanisevic
+
+### Principal Solutions Architect | AI & Machine Learning | Full-Stack Software Engineering | IT Leadership
+
+London, Ontario, Canada
+
+[LinkedIn](https://www.linkedin.com/in/jack-ivanisevic/) | [Apex Solutions & Knowledge](https://apexsandk.com/)
 
 ---
 
-# Featured Platforms
+## About Me
 
-## Invyntra
+I am a technology professional with over 20 years of experience designing, building, integrating, deploying, and maintaining software solutions, business systems, and technology infrastructure.
 
-<img src="assets/logos/invyntra.png" alt="Invyntra Logo" width="100">
+My background combines hands-on software engineering with IT leadership, systems architecture, artificial intelligence, machine learning, data management, intelligent automation, and digital business transformation.
 
-A multi-tenant asset lifecycle and compliance platform designed to help organizations track, manage, and stay ahead of critical asset expiries, inspections, maintenance activities, and operational workflows.
+As Principal Solutions Architect at Apex Solutions & Knowledge (ASK), my focus is on solving real-world business problems through practical, secure, maintainable, and scalable technology.
 
-### Highlights
+I believe technology should serve the needs of people and businesses, not the other way around.
 
-- Multi-tenant architecture
-- Role-based access control
-- Asset lifecycle management
-- Inspection and maintenance workflows
-- Escalations and notifications
-- Reporting and operational visibility
-- REST APIs and workflow automation
-
-**Tech:** Node.js, Express, TypeScript, Prisma, PostgreSQL, React
-
-**Repo:** https://github.com/jack-ivanisevic/Invyntra
+My approach extends beyond writing code. I work across the entire solution lifecycle, from understanding business requirements and architectural design through development, integration, deployment, troubleshooting, and continuous improvement.
 
 ---
 
-## PolicyIQ
+## What I Bring to an Organization
 
-<img src="assets/logos/policyiq.png" alt="PolicyIQ Logo" width="150">
+- Over 20 years of technology and software development experience.
+- Previous leadership experience as Director of IT Systems.
+- Hands-on full-stack web and mobile application development.
+- Artificial intelligence, machine learning, and LLM integration.
+- Enterprise systems architecture and application integration.
+- Linux infrastructure, hosting, migrations, and production support.
+- Secure multi-tenant application architecture and access control.
+- Data management, reporting, analytics, and intelligent automation.
+- CRM integration, email lifecycle automation, and digital marketing technology.
+- Technical documentation, mentorship, and stakeholder collaboration.
+- The ability to communicate complex technical concepts to technical and non-technical stakeholders.
 
-An AI-assisted policy governance platform focused on helping organizations manage policies, versions, approvals, and compliance processes.
-
-### Highlights
-
-- Policy lifecycle management
-- Version control and audit history
-- Role-based access control
-- Organization-aware architecture
-- AI-assisted policy understanding
-- Mobile-first experience
-- Secure and scalable design
-
-**Tech:** React Native, Expo, TypeScript, PostgreSQL, REST APIs
-
-**Repo:** https://github.com/jack-ivanisevic/PolicyIQ
+I combine established technology experience with a commitment to continuous learning and the responsible adoption of emerging technologies.
 
 ---
 
+## Selected Career Accomplishments
 
-## VaultIQ — AI-Powered Document Intelligence
+- Helped transform instructor-led training into an online learning platform supporting approximately 40,000–50,000 users across multiple organizations.
+- Reduced typical client onboarding time from approximately four days to one day through workflow automation and process improvements.
+- Designed and implemented integrated business applications, databases, reporting systems, and automated workflows.
+- Led enterprise IT operations, software development initiatives, infrastructure management, and technology modernization.
+- Developed and maintained production software solutions supporting business-critical operations.
+- Completed postgraduate studies in Artificial Intelligence and Machine Learning with a 4.0 GPA and recognition on the President's Honour List.
 
-<img src="assets/logos/VaultIQ.png" alt="VaultIQ Logo" width="140">
+---
 
-**Secure. Intelligent. Accessible.**
+# Featured Platforms & Projects
 
-VaultIQ is a planned AI-powered document intelligence and secure management platform developed by Apex Solutions & Knowledge (ASK).
+## Invyntra — Intelligent Asset & Compliance Management
 
-Designed initially for businesses, VaultIQ aims to simplify how organizations securely store, organize, search, and manage important documents throughout their lifecycle. A personal edition is envisioned for future development.
+**Status: Early Access / Beta**
+
+Invyntra is a multi-tenant asset lifecycle and compliance management platform designed to help businesses manage assets, inspections, maintenance, expiry dates, and operational responsibilities.
+
+The platform focuses on helping organizations improve operational visibility, reduce administrative overhead, and stay ahead of asset-related compliance obligations.
+
+### Key Capabilities
+
+- Multi-tenant architecture and organizational data isolation.
+- Role-based access control and permission management.
+- Asset lifecycle, inventory, and expiry tracking.
+- Inspection and maintenance workflows.
+- Configurable asset types and custom fields.
+- Search and filtering within authorized organizational boundaries.
+- Notifications, reporting, and operational visibility.
+- REST APIs and workflow automation.
+- Data integrity and accountable asset management.
+
+**Technology:** Node.js, Express, TypeScript, React, Prisma, PostgreSQL
+
+[Project Repository](https://github.com/jack-ivanisevic/Invyntra) | [Invyntra Early Access](https://apexsandk.com/invyntra-beta/)
+
+---
+
+## SentriLynx — Intelligent IT Monitoring & Cybersecurity Advisory
+
+**Status: In Development**
+
+**Trusted intelligence. Informed decisions.**
+
+SentriLynx is being developed to make intelligent IT monitoring and cybersecurity guidance accessible, affordable, and understandable for small businesses.
+
+Small businesses increasingly face many of the same technology and cybersecurity challenges as larger organizations, frequently without dedicated IT departments, specialist expertise, or enterprise-level budgets.
+
+SentriLynx aims to help close that gap by combining conventional monitoring technologies, artificial intelligence, and practical guidance.
+
+Its objective is to help businesses understand their technology environments, recognize potential threats, and make informed security decisions without requiring them to become cybersecurity experts.
 
 ### Planned Capabilities
 
-- Secure document storage and organization
-- AI-powered document classification and tagging
-- OCR and intelligent text extraction
-- Natural-language and semantic document search
-- Document expiry tracking and renewal reminders
-- Role-based permissions and secure sharing
-- Audit trails, retention policies, and compliance workflows
+- Proactive technology and security monitoring.
+- AI-assisted threat and vulnerability analysis.
+- Awareness of conventional and AI-powered cybersecurity threats.
+- Risk assessment, classification, and prioritization.
+- Plain-language explanations of complex technical security concerns.
+- Actionable recommendations and decision support.
+- Security activity documentation and accountability.
+- Compliance-related documentation and reporting.
+- Identification of situations requiring specialist assistance.
+- Human oversight and transparent decision-making.
 
-**Planned Tech:** React, TypeScript, Node.js, REST APIs, OCR, AI/NLP
+### Design Philosophy
 
-**Status:** Product planning — Development on hold
+- Observe Vigilantly.
+- Think Intelligently.
+- Act Responsibly.
 
-**Source:** Private / proprietary project — available for discussion upon request.
+SentriLynx is being designed around responsible AI adoption, transparency, security awareness, and user control.
 
----
+The platform is not currently available as an operational monitoring or cybersecurity service. Its planned capabilities may evolve through development, testing, and customer research.
 
-## LearnPilot — AI-Powered Personal Learning
-
-<img src="assets/logos/learn_pilot.png" alt="LearnPilot Logo" width="140">
-
-**Learn a little. Remember a lot.**
-
-LearnPilot is a personal, learner-facing AI-powered application being designed to help people build lasting knowledge through personalized 5–10-minute microlearning experiences.
-
-Focused on long-term retention rather than simply completing courses, LearnPilot emphasizes adaptive learning paths, intelligent reinforcement, and personalized AI coaching. It is designed to operate independently or as part of the broader **Learning Suite** ecosystem.
-
-### Planned Capabilities
-
-- AI-guided personal learning paths and coaching
-- Focused 5–10-minute microlearning sessions
-- Adaptive pacing and knowledge reinforcement
-- Individual progress tracking, achievements, and learning streaks
-- Mobile-first personal learning experience
-
-**Planned Tech:** React Native, TypeScript, Node.js, Express, PostgreSQL, Prisma, AI services, RevenueCat
-
-**Status:** Product definition and development planning
-
-**Source:** Private / proprietary project — available for discussion upon request.
+[Learn About SentriLynx](https://apexsandk.com/sentrilynx/)
 
 ---
 
-## Learning Suite — AI-Powered Learning Intelligence Platform
+## Synqorpacity — Intelligent AI Agent Orchestration
 
-<img src="assets/logos/Learning%20Suite%20Glossy%20Emblem.png" alt="Learning Suite Logo" width="190">
+**Status: Early-Stage Design**
 
-**Intelligent Learning. Connected Insights. Better Outcomes.**
+Synqorpacity is an AI orchestration initiative exploring how specialized AI agents can collaborate to support complex business, operational, and software development workflows.
 
-Learning Suite is a modular AI-powered learning intelligence platform being designed by **Apex Solutions & Knowledge (ASK)** to complement existing Learning Management Systems (LMS) or operate independently.
+Rather than relying on a single general-purpose AI agent, Synqorpacity explores coordinated environments in which specialized agents contribute their individual capabilities toward defined objectives.
 
-Its vision is to connect personal learning, intelligent assessments, mastery analytics, learning integrity, and lecture intelligence in one extensible ecosystem.
+### Design Objectives
+
+- Multi-agent coordination and task delegation.
+- Intelligent workflow orchestration.
+- Specialized AI agent roles and responsibilities.
+- Human-in-the-loop decision-making.
+- Approval-based execution.
+- Context and knowledge management.
+- Task validation and quality assurance.
+- Operational transparency and accountability.
+- Workflow monitoring and continuous improvement.
+- Controlled automation and responsible AI governance.
+
+The objective is not simply to automate individual tasks, but to coordinate specialized AI capabilities within structured, responsible, and measurable workflows.
+
+Synqorpacity is currently an early-stage architecture and product design initiative.
+
+---
+
+## Apex Solutions & Knowledge — Corporate Website
+
+**Status: Live**
+
+A custom WordPress platform developed for Apex Solutions & Knowledge (ASK), incorporating purpose-built components, reusable architectural elements, and business-specific functionality.
+
+The website provides a foundation for communicating ASK's technology services, showcasing proprietary software initiatives, and supporting business development.
+
+### Key Features
+
+- Custom WordPress block theme.
+- Reusable templates and page patterns.
+- PHP-based companion plugin architecture.
+- Secure form handling and input validation.
+- Spam protection and private application records.
+- Invyntra early-access application management.
+- Product landing pages and customer discovery initiatives.
+- Responsive design and custom branding.
+- Search engine optimization fundamentals.
+- Linux-based hosting and deployment workflows.
+- Version-controlled development and deployment processes.
+
+**Technology:** PHP, WordPress, HTML, CSS, JavaScript, Bash, Git, SSH, rsync
+
+[Visit Apex Solutions & Knowledge](https://apexsandk.com/)
+
+---
+
+## PolicyIQ — AI-Assisted Policy Governance
+
+A portfolio project focused on organizational policy management, document governance, version control, approvals, and compliance processes.
+
+PolicyIQ explores how intelligent technology can help organizations improve access to policies, maintain accountability, and simplify policy-related operational workflows.
+
+### Project Focus
+
+- Policy lifecycle management.
+- Version control and audit history.
+- Role-based access control.
+- Organization-aware architecture.
+- AI-assisted policy understanding.
+- Policy approval and governance workflows.
+- Mobile-first application design.
+- Secure and maintainable application architecture.
+
+**Technology:** React Native, Expo, TypeScript, PostgreSQL, REST APIs
+
+[Project Repository](https://github.com/jack-ivanisevic/PolicyIQ)
+
+---
+
+# Additional Research & Product Initiatives
+
+## ASK Learning Suite — AI-Powered Learning Intelligence
+
+**Status: Product Planning**
+
+The ASK Learning Suite is an envisioned modular AI-powered learning ecosystem designed to support adaptive learning, intelligent assessment, knowledge retention, and learning integrity.
+
+The platform is intended to complement existing Learning Management Systems or operate independently through specialized, interconnected modules.
 
 ### Planned Modules
 
-- **LearnPilot** — Personalized AI-guided learning and microlearning
-- **QuizLab** — Intelligent assessments and adaptive quizzes
-- **TrackAI** — Mastery tracking and proof-of-learning analytics
-- **Guardian** — Learning integrity, verification, and compliance
-- **VoxPhyre** — Lecture intelligence, transcription, and AI-assisted understanding
+| Module | Purpose |
+| --- | --- |
+| LearnPilot | Personalized AI-assisted learning and microlearning |
+| QuizLab | Intelligent assessments and adaptive quizzes |
+| TrackAI | Learning progress, mastery tracking, and analytics |
+| Guardian | Learning integrity, verification, and compliance |
+| VoxPhyre | Lecture intelligence, transcription, and AI-assisted understanding |
 
-**Current Focus:** LearnPilot is the first module being defined and developed.
+### LearnPilot — AI-Powered Personal Learning
 
-**Status:** Product planning and phased development; modules and integrations are planned, not necessarily implemented.
+LearnPilot is envisioned as a learner-focused application that promotes long-term knowledge retention through personalized, AI-assisted microlearning experiences.
 
-**Source:** Private / proprietary project — available for discussion upon request.
+Planned capabilities include:
+
+- Personalized learning pathways.
+- Five-to-ten-minute microlearning sessions.
+- AI-assisted coaching and reinforcement.
+- Adaptive learning experiences.
+- Individual learning progress tracking.
+- Knowledge retention and mastery assessment.
+- Mobile-first learning experiences.
+
+**Planned Technology:** React Native, TypeScript, Node.js, Express, PostgreSQL, Prisma, AI services
 
 ---
 
-## ASK Website — Custom WordPress Platform
+## VaultIQ — Intelligent Document Management
 
-<img src="assets/logos/ask-logo.png" alt="Apex Solutions & Knowledge Logo" width="100">
+**Status: Product Planning / Development on Hold**
 
-A custom WordPress website developed for Apex Solutions & Knowledge (ASK), featuring a purpose-built block theme, reusable page templates, and a companion plugin for business-specific functionality.
+VaultIQ is a proposed AI-assisted document intelligence platform focused on simplifying how organizations securely store, organize, discover, and manage important documents throughout their lifecycle.
 
-### Highlights
+### Planned Capabilities
 
-- Custom WordPress block theme and reusable page patterns
-- PHP-based plugin architecture and custom content types
-- Secure form handling, input validation, and spam protection
-- Invyntra Beta application management and email notifications
-- Private application records within WordPress
-- Responsive layouts and custom branding
-- Linux server administration and SSH/rsync staging deployment
+- Secure document storage and organization.
+- AI-assisted document classification and tagging.
+- Optical character recognition and intelligent text extraction.
+- Natural-language and semantic document search.
+- Document expiry tracking and renewal reminders.
+- Role-based access control and secure sharing.
+- Document retention and governance workflows.
+- Audit trails and accountability.
 
-**Tech:** PHP 8.4, WordPress, HTML, CSS, Bash, Git, SSH, rsync
-
-**Website:** https://apexsandk.com/
-
-**Source:** Private repository — available for discussion upon request.
+**Planned Technology:** React, TypeScript, Node.js, REST APIs, OCR, AI/NLP
 
 ---
 
 ## PieceFall — Interactive Puzzle Game
 
-<img src="assets/logos/piecefall.png" alt="PieceFall Logo" width="240">
+**Status: Prototype**
 
-An original tile-based puzzle game being developed with React Native and TypeScript. PieceFall combines image-matching challenges with gravity-driven movement, connected tile groups, and interactive drag-and-drop mechanics.
+PieceFall is an original mobile puzzle game exploring image-based challenges, gravity-driven movement, connected tile groups, and interactive game mechanics.
 
-### Highlights
+### Project Highlights
 
-- Custom tile movement and collision logic
-- Connected tile groups with dynamic joining and separation
-- Gravity-driven board and column queue mechanics
-- Animated tile displacement and swapping
-- Image-based puzzle completion mechanics
-- Scoring system design
-- Ongoing prototype development and testing
+- Custom tile movement and collision logic.
+- Dynamic joining and separation of connected tile groups.
+- Gravity-driven board mechanics.
+- Animated tile displacement and swapping.
+- Image-based puzzle completion.
+- Drag-and-drop interaction.
+- Scoring system design.
+- Game mechanics experimentation and prototype testing.
 
-**Tech:** React Native, TypeScript, JavaScript
-
-**Status:** Active development / prototype
-
-**Source:** Private repository — gameplay demonstration planned.
+**Technology:** React Native, TypeScript, JavaScript
 
 ---
 
-# Skills Matrix
+# Technical Expertise
 
-## Systems Architecture & Integration
+## Core Technology Stack
 
-- REST API design & system integration (Webhooks, Event-driven logic)
-- JSON parsing, normalization, transformation & cross-system synchronization
-- SQL querying, schema design, and data modeling
-- Linux tooling, SSH server operations & command-line proficiency
-- Systems architecture, documentation, and modular code organization
-
-## Development & Leadership
-
-- Python development (Automation, Data Processing, API services)
-- Full-stack architecture (Node.js, Express, React, TypeScript)
-- CRUD operations, validation, error handling & secure API request handling
-- Strategic IT Leadership: Aligning technical debt reduction with business growth
-- UI logic for dashboards & high-performance internal tools
-
-## CRM & Deliverability Engineering
-
-- Lifecycle automation: Welcome, cart, post-purchase, winback, and sunset flows
-- Segmentation strategy, personalization & data normalization
-- Deliverability: SPF/DKIM/DMARC, domain warming, and inbox troubleshooting
-- A/B testing, performance analytics, and UTM governance
-- CRM migrations (Mailchimp → Klaviyo, HubSpot, SFMC familiarity)
-- Compliance: CASL, CAN-SPAM, and list hygiene workflows
-- Klaviyo lifecycle marketing and customer retention workflows
-- Revenue attribution and campaign performance analysis
-
-## AI & Data Processing
-
-- ML workflows: Classification, preprocessing, evaluation, and pipelines
-- Jupyter-based experimentation and dataset preparation
-- Model interpretation: Accuracy, precision, recall, and F1
-- AI-assisted workflow automation and rapid prototyping
+| Area | Technologies & Capabilities |
+| --- | --- |
+| Programming Languages | Python, PHP, JavaScript, TypeScript, SQL, Java, Bash, HTML, CSS |
+| Frontend Development | React, React Native, Expo, Vite, Vue.js, WordPress |
+| Backend Development | Node.js, Express, FastAPI, PHP, Laravel, REST APIs |
+| Databases | PostgreSQL, MySQL, MariaDB, Prisma, relational data modeling |
+| Artificial Intelligence | Machine learning, LLM integration, prompt engineering, RAG, NLP fundamentals, model evaluation |
+| Development Tools | Git, GitHub, VS Code, Postman, DBeaver, Docker |
+| Infrastructure | Linux, Ubuntu, AlmaLinux, Plesk, SSH, DNS, hosting and server administration |
+| Security | Authentication, RBAC, tenant isolation, secure APIs, vulnerability awareness, backup and recovery |
+| Automation | API integration, workflow orchestration, data processing, intelligent business automation |
+| Marketing Technology | Klaviyo, Mailchimp, GA4, CRM integration, lifecycle automation, email deliverability |
 
 ---
 
-<details>
-<summary><strong>Full Tech Stack (Click to Expand)</strong></summary>
+## Software Engineering & Architecture
 
-<br>
-
-## Languages
-
-- Python
-- PHP
-- JavaScript
-- TypeScript (Proficient)
-- SQL
-- HTML / CSS
-- Bash / Shell scripting
-
-## Backend Frameworks & Libraries
-
-- FastAPI
-- Node.js & Express.js
-- Django (Foundational)
-- Flask
-- Pandas, NumPy, scikit-learn
-- Requests — API workflows
-
-## Frontend & UI Frameworks
-
-- React & React Native
-- Advanced UI Animations (GSAP)
-- Responsive UI component patterns for dashboards
-
-## Databases & Cloud
-
-- PostgreSQL (Foundational)
-- MySQL / MariaDB / SQLite
-- AWS (S3, IAM) & DigitalOcean
-- Docker (Foundational)
-- Nginx/Apache configuration
-
-## Tools & DevOps
-
-- Git / GitHub / GitHub Actions (CI/CD)
-- Postman & cURL (API testing)
-- DBeaver & phpMyAdmin
-- Systemd logs & service management
-
-</details>
+- Full-stack web application development.
+- Cross-platform mobile application development.
+- REST API design and implementation.
+- Multi-tenant SaaS architecture.
+- Role-based access control.
+- Application and systems integration.
+- Database architecture and data modeling.
+- Modular software architecture.
+- Secure authentication and authorization.
+- Input validation and error handling.
+- Application troubleshooting and optimization.
+- Technical documentation and maintainable code organization.
+- Software testing and continuous improvement.
+- Version control and deployment workflows.
 
 ---
 
-# Selected Work
+## Artificial Intelligence & Machine Learning
 
-## System & Integration Work
-
-- Built and stabilized backend systems and APIs for real-time data workflows in production environments
-- Integrated third-party platforms including CRM, email, and external services using APIs, webhooks, and data pipelines
-- Diagnosed and resolved issues in live systems, improving reliability and performance
-
-## CRM & Automation Systems
-
-- Designed and improved lifecycle marketing flows including welcome, abandoned cart, and winback automations
-- Cleaned and structured data for accurate segmentation and automation
-- Improved lifecycle marketing performance, deliverability, and customer segmentation across Klaviyo and related CRM platforms
-
-## Web & Application Development
-
-- Developed and maintained WordPress and custom web applications
-- Built backend logic and integrations to connect application layers with external services
-- Delivered full-stack solutions across PHP, JavaScript, TypeScript, and Python-based environments
+- Large Language Models (LLMs).
+- Machine learning fundamentals.
+- Supervised and unsupervised learning.
+- Classification and predictive modeling.
+- Data preprocessing and feature preparation.
+- Model training and evaluation.
+- Accuracy, precision, recall, and F1-score evaluation.
+- Natural language processing fundamentals.
+- Prompt engineering.
+- Retrieval-Augmented Generation (RAG).
+- AI-assisted software development.
+- Intelligent workflow automation.
+- AI agent orchestration concepts.
+- Human-in-the-loop AI workflows.
+- Responsible AI adoption and governance principles.
 
 ---
 
-# Featured Case Studies
+## Data Engineering & Business Intelligence
 
-## Invyntra — Asset Lifecycle & Compliance Platform
-
-Multi-tenant SaaS platform for managing asset expiries, inspections, maintenance workflows, notifications, reporting, and operational visibility.
-
-**Tech:** Node.js, Express, TypeScript, Prisma, PostgreSQL, React
-
----
-
-## PolicyIQ — AI-Assisted Policy Governance Platform
-
-Mobile-first policy management platform providing lifecycle management, versioning, approvals, audit history, and AI-assisted policy understanding.
-
-**Tech:** React Native, Expo, TypeScript, PostgreSQL
+- Relational database design.
+- SQL querying and data manipulation.
+- Data normalization and transformation.
+- Data processing and integration workflows.
+- Database migration and consolidation.
+- Data integrity and validation.
+- Business reporting and operational dashboards.
+- Data analysis and visualization.
+- API-driven data exchange.
+- Business process automation.
+- Data-driven decision support.
 
 ---
 
-## Technical Integrations & Webhook Systems
+## Infrastructure & IT Operations
 
-Backend integration patterns including API workflows, webhook processing, JSON transformation, event routing, and system-to-system data flow.
-
-**Repo:** https://github.com/jack-ivanisevic/technical-integrations-webhooks
-
----
-
-## CRM Migration Case Study — Mailchimp → Klaviyo
-
-End-to-end migration including data normalization, segmentation structure, flow rebuilds, DNS authentication, and deliverability improvements.
-
-**Repo:** https://github.com/jack-ivanisevic/crm-migration
-
----
-
-## Mini CRM Dashboard Architecture
-
-Concept-level full-stack CRM dashboard architecture including backend route patterns, data modeling, and UI logic for internal CRM workflow management.
-
-**Repo:** https://github.com/jack-ivanisevic/mini-crm-dashboard-architecture
+- Linux server administration.
+- Ubuntu and AlmaLinux environments.
+- Web hosting and application deployment.
+- Plesk server management.
+- DNS and domain administration.
+- SSL/TLS certificate management.
+- Email infrastructure and troubleshooting.
+- SSH and remote server administration.
+- Bash scripting and command-line tooling.
+- Backup and recovery processes.
+- Application and infrastructure migrations.
+- Production environment troubleshooting.
+- Systems monitoring and maintenance.
+- Technology lifecycle management.
 
 ---
 
-## Python Automation Scripts
+## Security & Responsible Technology
 
-Practical Python utilities for CRM and data workflows, including CSV cleaning, JSON normalization, API fetching, and general-purpose data processing.
-
-**Repo:** https://github.com/jack-ivanisevic/python-automation-scripts
-
----
-
-## Inventory System Architecture
-
-High-level system architecture for a scalable inventory and asset tracking platform, including API structure, data models, workflow planning, and operational logic.
-
-**Repo:** https://github.com/jack-ivanisevic/inventory-system-architecture
-
----
-
-# Additional Projects
-
-- Lifecycle Automation Architecture  
-  https://github.com/jack-ivanisevic/lifecycle-automation-architecture
-
-- Analytics & Data Frameworks  
-  https://github.com/jack-ivanisevic/analytics-data-frameworks
-
-- Cancer Cell Classification — Machine Learning  
-  https://github.com/jack-ivanisevic/ml-cancer-cell-classification
-
-- AI Email Subject Generator  
-  https://github.com/jack-ivanisevic/ai-email-subject-line-generator
-
-- LMS Module Development  
-  https://github.com/jack-ivanisevic/lms-module-development
+- Secure application architecture.
+- User authentication and authorization.
+- Role-based access control.
+- Multi-tenant data isolation.
+- Least-privilege principles.
+- Secure API integration.
+- Input validation.
+- Infrastructure security awareness.
+- Data integrity and confidentiality.
+- Security-related documentation.
+- Backup, recovery, and operational resilience.
+- Responsible AI integration.
+- Human oversight and accountable automation.
 
 ---
 
-# Contact
+## CRM, Marketing & Customer Automation
 
-**Email:** tftjack@gmail.com
+My technical background is complemented by experience in digital marketing systems, customer lifecycle management, and business automation.
 
-**LinkedIn:** https://www.linkedin.com/in/jack-ivanisevic/
+### Areas of Experience
+
+- CRM and marketing platform integration.
+- Email lifecycle automation.
+- Customer segmentation and personalization.
+- Welcome, post-purchase, win-back, and retention workflows.
+- Marketing data normalization.
+- Campaign reporting and performance analytics.
+- Google Analytics 4.
+- A/B testing.
+- UTM tracking and campaign measurement.
+- Email deliverability troubleshooting.
+- SPF, DKIM, and DMARC.
+- Email list hygiene and compliance-aware workflows.
+- Marketing and business process integration.
+
+**Platforms:** Klaviyo, Mailchimp, Google Analytics, WordPress
+
+---
+
+# My Approach to Artificial Intelligence
+
+I view artificial intelligence as an engineering capability that should complement human judgment, professional experience, and established software development practices.
+
+AI should be applied where it solves meaningful problems, improves operational efficiency, or enables capabilities that would otherwise be difficult to achieve.
+
+My interests include:
+
+- Practical machine learning applications.
+- Large language model integration.
+- Retrieval-augmented generation.
+- Intelligent workflow automation.
+- Multi-agent systems and orchestration.
+- AI-assisted software engineering.
+- AI-driven cybersecurity awareness.
+- Business process intelligence.
+- Responsible AI governance.
+- Human oversight, validation, and accountability.
+
+I believe AI-generated outputs should be evaluated, tested, and validated rather than accepted without question.
+
+The goal is not simply to use artificial intelligence, but to use it intelligently and responsibly.
+
+---
+
+# Engineering Philosophy
+
+- Understand the problem before selecting the technology.
+- Design security and data integrity into the architecture.
+- Build software that is maintainable and understandable.
+- Prioritize practical solutions over unnecessary complexity.
+- Test assumptions before implementing solutions.
+- Automate repetitive tasks where automation provides measurable value.
+- Maintain human accountability for consequential decisions.
+- Document decisions, architecture, and operational processes.
+- Treat continuous learning as a professional responsibility.
+- Build technology that delivers meaningful value to the people who use it.
+
+---
+
+# Professional Experience
+
+My professional background includes experience as:
+
+- Principal Solutions Architect.
+- Director of IT Systems.
+- Full-Stack Software Developer.
+- Systems and Automation Consultant.
+- Technology Infrastructure Administrator.
+- Digital Marketing and CRM Technology Consultant.
+- Adult Education Instructor.
+
+These experiences have provided me with a broad perspective on technology, business operations, organizational needs, education, and the importance of delivering solutions that are technically sound and practically useful.
+
+I am comfortable working independently, collaborating with multidisciplinary teams, communicating with stakeholders, mentoring others, and taking ownership of complex technical challenges.
+
+---
+
+# Education
+
+## Fanshawe College — London, Ontario, Canada
+
+### Artificial Intelligence & Machine Learning
+
+**2024–2025**
+
+Ontario College Graduate Certificate
+
+- GPA: 4.0
+- President's Honour List
+- Artificial intelligence and machine learning.
+- Python programming.
+- Data processing and analytics.
+- Predictive modeling.
+- Model evaluation and applied AI solutions.
+
+### Mobile Application Development
+
+**2022–2024**
+
+- Native and cross-platform mobile development.
+- Android and iOS development.
+- React Native.
+- REST API integration.
+- Database integration.
+- Mobile application architecture.
+
+### Web Development & Internet Applications
+
+**2020–2021**
+
+- Full-stack web development.
+- HTML, CSS, JavaScript, and PHP.
+- Relational databases.
+- Server-side programming.
+- Web application design and development.
+
+### Marketing Management
+
+**2025–2026 — Additional Postgraduate Coursework**
+
+- Marketing strategy.
+- Digital marketing.
+- Market research.
+- Consumer behaviour.
+- Business development.
+- Marketing analytics.
+
+---
+
+# Professional Development
+
+My approach to professional development combines formal education, industry training, independent research, practical experimentation, and extensive real-world technology experience.
+
+Areas of ongoing learning include:
+
+- Artificial intelligence and emerging AI technologies.
+- AI agent orchestration.
+- Software engineering and architecture.
+- Cybersecurity and responsible technology.
+- Modern application development.
+- Infrastructure automation.
+- Data science and machine learning.
+- Digital marketing and business automation.
+- Agile development and Scrum methodologies.
+
+---
+
+# Apex Solutions & Knowledge (ASK)
+
+**Data-Driven Answers on Demand.**
+
+Apex Solutions & Knowledge focuses on delivering practical technology solutions designed around real-world business problems.
+
+### Areas of Focus
+
+- Artificial Intelligence & Intelligent Automation.
+- Custom Software & SaaS Development.
+- Data, Analytics & Business Intelligence.
+- Systems Integration & Business Automation.
+- Digital Marketing & Customer Automation.
+- Web, Hosting & Technology Services.
+
+ASK also serves as a foundation for developing original software platforms that address recurring business and organizational challenges.
+
+My philosophy is simple:
+
+Understand the problem.
+
+Determine the appropriate solution.
+
+Build it responsibly.
+
+Deliver meaningful results.
+
+[Visit Apex Solutions & Knowledge](https://apexsandk.com/)
+
+---
+
+# Professional Opportunities
+
+I am interested in opportunities where I can contribute to meaningful technology initiatives, solve challenging problems, and collaborate with teams that value curiosity, accountability, and continuous improvement.
+
+### Areas of Interest
+
+- Solutions Architecture.
+- Artificial Intelligence & Machine Learning.
+- AI Application Development.
+- Full-Stack Software Engineering.
+- Backend Software Development.
+- Intelligent Automation.
+- Systems Integration.
+- IT Leadership.
+- Technology Operations.
+- Data-Driven Business Transformation.
+- Marketing Technology & CRM Automation.
+
+I am open to remote opportunities across Canada and internationally where Canadian-based remote employment is supported, as well as suitable opportunities in the London, Ontario region.
+
+I bring a combination of established professional experience, hands-on technical capabilities, business awareness, and a genuine commitment to continuous learning.
+
+---
+
+# Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/jack-ivanisevic/)
+- [GitHub](https://github.com/jack-ivanisevic/)
+- [Apex Solutions & Knowledge](https://apexsandk.com/)
+
+London, Ontario, Canada
+
+---
+
+### Ask Clearly. Act Patiently. Trust the Timing.
+
+*Technology should solve problems, not create more of them.*
